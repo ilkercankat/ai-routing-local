@@ -1,0 +1,165 @@
+{
+  "schema_version": "v1",
+  "revision": 1,
+  "policy_revision": "demo-v1",
+  "generated_at": "2026-12-14T00:00:00Z",
+  "valid_until": "2026-12-14T00:15:00Z",
+  "candidates": [
+    {
+      "candidate_id": "demo-lt",
+      "pool_id": "demo-a",
+      "entitlement_id": "quota-a",
+      "identity": {
+        "provider": "provider-a",
+        "model_family": "model-lt",
+        "requested_alias": "model-lt-preview",
+        "resolved_release": "model-lt-1",
+        "harness": "test-a",
+        "cli_version": "1.0",
+        "effort": "medium",
+        "role": "implement",
+        "tools": [],
+        "permission_profile": "read-only",
+        "skill_revisions": {},
+        "prompt_revision": "1"
+      },
+      "lifecycle": "active",
+      "segment_prior": "B",
+      "enabled": true,
+      "cost_tier": "subscription",
+      "tariff_revision": null,
+      "currency": null
+    },
+    {
+      "candidate_id": "demo-alt",
+      "pool_id": "demo-a",
+      "entitlement_id": "quota-a",
+      "identity": {
+        "provider": "provider-a",
+        "model_family": "model-alt",
+        "requested_alias": "model-alt-preview",
+        "resolved_release": "model-alt-1",
+        "harness": "test-a",
+        "cli_version": "1.0",
+        "effort": "medium",
+        "role": "implement",
+        "tools": [],
+        "permission_profile": "read-only",
+        "skill_revisions": {},
+        "prompt_revision": "1"
+      },
+      "lifecycle": "active",
+      "segment_prior": "B",
+      "enabled": false,
+      "cost_tier": "subscription",
+      "tariff_revision": null,
+      "currency": null
+    },
+    {
+      "candidate_id": "demo-hq",
+      "pool_id": "demo-b",
+      "entitlement_id": "quota-b",
+      "identity": {
+        "provider": "provider-b",
+        "model_family": "model-hq",
+        "requested_alias": "model-hq-preview",
+        "resolved_release": "model-hq-1",
+        "harness": "test-b",
+        "cli_version": "1.0",
+        "effort": "medium",
+        "role": "implement",
+        "tools": [],
+        "permission_profile": "read-only",
+        "skill_revisions": {},
+        "prompt_revision": "1"
+      },
+      "lifecycle": "active",
+      "segment_prior": "A",
+      "enabled": true,
+      "cost_tier": "subscription",
+      "tariff_revision": null,
+      "currency": null
+    }
+  ],
+  "capabilities": [],
+  "pools": [
+    {
+      "pool_id": "demo-a",
+      "entitlement_id": "quota-a",
+      "provider": "provider-a",
+      "account_id": "sample-a",
+      "kind": "subscription",
+      "windows": [
+        {
+          "window_id": "5h",
+          "remaining": 90.0,
+          "limit": 100.0,
+          "used": 10.0,
+          "unit": "percent",
+          "resets_at": "2026-12-14T05:00:00Z",
+          "observed_at": "2026-12-14T00:00:00Z",
+          "source": "synthetic",
+          "freshness": "fresh",
+          "confidence": "high",
+          "validity_seconds": 900
+        }
+      ],
+      "concurrency_limit": 2,
+      "active_concurrency": 0,
+      "safety_margin": 5.0,
+      "unexplained_delta": 0.0,
+      "authority": "shared",
+      "protected_shares": [],
+      "offline_allocations": []
+    },
+    {
+      "pool_id": "demo-b",
+      "entitlement_id": "quota-b",
+      "provider": "provider-b",
+      "account_id": "sample-b",
+      "kind": "subscription",
+      "windows": [
+        {
+          "window_id": "5h",
+          "remaining": 60.0,
+          "limit": 100.0,
+          "used": 40.0,
+          "unit": "percent",
+          "resets_at": "2026-12-14T05:00:00Z",
+          "observed_at": "2026-12-14T00:00:00Z",
+          "source": "synthetic",
+          "freshness": "fresh",
+          "confidence": "high",
+          "validity_seconds": 900
+        }
+      ],
+      "concurrency_limit": 2,
+      "active_concurrency": 0,
+      "safety_margin": 5.0,
+      "unexplained_delta": 0.0,
+      "authority": "shared",
+      "protected_shares": [],
+      "offline_allocations": []
+    }
+  ],
+  "project_limits": {
+    "demo": {
+      "project_id": "demo",
+      "max_cash_micros": 0,
+      "currency": "USD",
+      "pool_caps": {
+        "demo-a": 75.0,
+        "demo-b": 75.0
+      },
+      "allowed_providers": [
+        "provider-a",
+        "provider-b"
+      ],
+      "allowed_models": [],
+      "allow_paid_fallback": false,
+      "allow_auto_topup": false
+    }
+  },
+  "active_holds": [],
+  "protected_shares": []
+}

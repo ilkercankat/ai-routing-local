@@ -1,0 +1,127 @@
+@import "tailwindcss" source("./");
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-good-ink: var(--good-ink);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-critical: var(--critical);
+  --color-critical-soft: var(--critical-soft);
+  --color-critical-ink: var(--critical-ink);
+  --color-neutral: var(--neutral);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-neutral-ink: var(--neutral-ink);
+  --color-track: var(--track);
+}
+
+:root {
+  color-scheme: light;
+  --radius: 0.75rem;
+  --background: oklch(0.985 0.002 247);
+  --foreground: oklch(0.21 0.006 286);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.006 286);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.006 286);
+  --primary: oklch(0.21 0.006 286);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.967 0.001 286);
+  --secondary-foreground: oklch(0.21 0.006 286);
+  --muted: oklch(0.967 0.001 286);
+  --muted-foreground: oklch(0.52 0.014 286);
+  --accent: oklch(0.967 0.001 286);
+  --accent-foreground: oklch(0.21 0.006 286);
+  --destructive: oklch(0.577 0.245 27);
+  --border: oklch(0.92 0.004 286);
+  --input: oklch(0.92 0.004 286);
+  --ring: oklch(0.705 0.015 286);
+  --track: oklch(0.94 0.004 286);
+
+  --good: oklch(0.62 0.17 150);
+  --good-soft: oklch(0.95 0.05 150);
+  --good-ink: oklch(0.45 0.13 150);
+  --warning: oklch(0.76 0.16 70);
+  --warning-soft: oklch(0.96 0.05 80);
+  --warning-ink: oklch(0.5 0.12 60);
+  --critical: oklch(0.6 0.2 25);
+  --critical-soft: oklch(0.95 0.035 20);
+  --critical-ink: oklch(0.5 0.18 25);
+  --neutral: oklch(0.6 0.015 286);
+  --neutral-soft: oklch(0.955 0.003 286);
+  --neutral-ink: oklch(0.45 0.014 286);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: oklch(0.16 0.004 286);
+    --foreground: oklch(0.96 0 0);
+    --card: oklch(0.2 0.005 286);
+    --card-foreground: oklch(0.96 0 0);
+    --popover: oklch(0.24 0.006 286);
+    --popover-foreground: oklch(0.96 0 0);
+    --primary: oklch(0.92 0.004 286);
+    --primary-foreground: oklch(0.21 0.006 286);
+    --secondary: oklch(0.27 0.006 286);
+    --secondary-foreground: oklch(0.96 0 0);
+    --muted: oklch(0.27 0.006 286);
+    --muted-foreground: oklch(0.71 0.013 286);
+    --accent: oklch(0.27 0.006 286);
+    --accent-foreground: oklch(0.96 0 0);
+    --destructive: oklch(0.7 0.19 22);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 14%);
+    --ring: oklch(0.55 0.015 286);
+    --track: oklch(1 0 0 / 8%);
+
+    --good: oklch(0.7 0.16 150);
+    --good-soft: oklch(0.7 0.16 150 / 14%);
+    --good-ink: oklch(0.8 0.14 150);
+    --warning: oklch(0.8 0.15 75);
+    --warning-soft: oklch(0.8 0.15 75 / 14%);
+    --warning-ink: oklch(0.85 0.13 80);
+    --critical: oklch(0.68 0.19 25);
+    --critical-soft: oklch(0.68 0.19 25 / 15%);
+    --critical-ink: oklch(0.78 0.14 25);
+    --neutral: oklch(0.6 0.015 286);
+    --neutral-soft: oklch(1 0 0 / 6%);
+    --neutral-ink: oklch(0.78 0.01 286);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "tnum" 1, "cv11" 1;
+  }
+}
